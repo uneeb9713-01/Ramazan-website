@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopiverse - Luxury Store</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        @media (max-width:768px){
+  .carousel img{ height:220px; }
+}
+
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
+            <a href="product.html" class="text-2xl font-bold text-blue-600 flex items-center">
+                <i class="fas fa-shopping-bag text-pink-600 mr-2"></i> luxemMart
+            </a>
+            
+            <!-- <div class="relative flex-grow max-w-lg hidden md:block">
+                <input type="text" placeholder="Search For Product" class="w-full pl-6 pr-16 py-2 border-2 border-gray-100 rounded-full focus:outline-none focus:border-blue-500 transition-all">
+                <button class="absolute right-1.5 top-1.5 bg-blue-600 text-white px-5 py-1.5 rounded-full hover:bg-blue-700">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div> -->
+
+            <div class="flex items-center gap-6">
+                <a href="contact.html" class="text-xl text-gray-700 hover:text-blue-600 transition"><i class="fas fa-user"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-r from-blue-50 to-pink-50 py-12 px-4 border-b">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-8">
+            <div class="flex-1 text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Azadi Sale <span class="text-blue-600">2025</span></h1>
+                <p class="text-lg text-gray-600 mb-8 italic">“Pakistan Zindabad ek roshan mustaqbil ki umeed ke saath.”</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                   <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-6">
+    <a href="product.html" class="inline-block border-2 border-blue-600 text-blue-600 px-10 py-3 rounded-full font-bold hover:bg-blue-600 hover:text-white transition-all duration-300 text-center">
+        Shop Now
+    </a>
+    <a href="product.html" class="inline-block border-2 border-blue-600 text-blue-600 px-10 py-3 rounded-full font-bold hover:bg-blue-600 hover:text-white transition-all duration-300 text-center">
+        For More
+    </a>
+
+    <!-- <a href="register.html" class="inline-block border-2 border-blue-600 text-blue-600 px-10 py-3 rounded-full font-bold hover:bg-blue-600 hover:text-white transition-all duration-300 text-center">
+        For Order Now
+    </a> -->
+</div>
+                </div>
+            </div>
+            <div class="flex-1">
+                <img src="https://thumbs.dreamstime.com/b/women-s-accessories-costume-jewelry-fashion-scarves-handbag-bags-sunglasses-glasses-cases-cosmetics-summer-rings-earrings-bracelet-145826654.jpg" alt="Hero" class="rounded-2xl shadow-2xl w-full h-80 md:h-[450px] object-cover transform hover:scale-[1.02] transition">
+            </div>
+        </div>
+    </section>
+        
+   <!-- Carousal -->
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+    <img src="https://zeesy.pk/cdn/shop/files/P-3-HyderabadiGulubandNecklace.webp?v=1766813099" class="d-block w-100 object-fit-cover" style="height:400px; width: 400px;">
+
+    </div>
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5P_2aXs0LsQ_vtal-6LKtze5in8x-AfBMeg&s" class="d-block w-100" style="height:400px; width: 400px;" >
+    </div>
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepTfkO-SMGwTD-OPOi1ZJ5LD3qCWKdp2hwQ&s" class="d-block w-100" style="height:400px; width: 400px;">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    <section class="max-w-7xl mx-auto px-4 py-16">
+        <div class="flex justify-between items-end mb-10">
+            <div>
+                <h2 class="text-3xl font-bold text-gray-800">Featured Products</h2>
+                <div class="h-1 w-20 bg-blue-600 mt-2"></div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <span class="absolute top-4 left-4 bg-pink-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10">Sale</span>
+                    <img src="./0000001.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="bg-white px-6 py-2 rounded-full font-semibold text-sm shadow-xl">Quick View</span>
+                    </div>
+                </div>  
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Braclet</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">golden black stone braclet</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS. 400</div>
+                    <p class="text-blue-600">Code#0000001</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000002.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">necklace</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Silver necklace</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS. 500</div>
+                    <p class="text-blue-600">Code#0000002</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10">New</span>
+                    <img src="./0000025.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">white edition</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Special ear rings</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">600</div>
+                    <p class="text-blue-600">Code#0000025</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000026.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">multi colors</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Special ear rings</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs 800</div>
+                    <p class="text-blue-600">Code#000026</p>
+                   <a href="contact.html"> <button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000013.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">braclet</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden hand braclet</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs 500</div>
+                    <p class="text-blue-600">Code#0000013</p>
+                   <a href="contact.html"> <button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000014.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">braclet</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden hand braclet</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs 500</div>
+                    <p class="text-blue-600">Code#0000013</p>
+                   <a href="contact.html"> <button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000027.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Necklace</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Necklace with ear topps</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">600</div>
+                    <p class="text-blue-600">Code#000027</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000029.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">NECLACE</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">   SILVER SHINNY NECKLACE</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS: 1000</div>
+                <p class="text-blue-600">Code#000029</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <span class="absolute top-4 left-4 bg-pink-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10">Best Seller</span>
+                    <img src="./0000030.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">NECLACE</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">GOLDEN SHINNY NECLACE</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS:1000</div>
+                    <p class="text-blue-600">Code#0000030</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000033.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">EAR RING</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">LIGHT WEIGHT EAR RINGS GOLD EDITION</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS:900</div>
+                    <p class="text-blue-600">code#0000033</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10">New</span>
+                    <img src="./0000034.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">EAR RINGS</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">LIGHT WEIGHT EAR RINGS SILVER EDITION</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS:900</div>
+                    <p class="text-blue-600">Code#0000034</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000035.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Ring</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">silver ring</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS: 450</div>
+                    <p class="text-blue-600">Code#0000035</p>
+                   <a href="contact.html"> <button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000036.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Ring</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden ring</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS: 450</div>
+                    <p class="text-blue-600">Code#0000036</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000038.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Ring</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden smart ring</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:400</div>
+                    <p class="text-blue-600">Code#000013</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <!-- <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <span class="absolute top-4 left-4 bg-pink-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10">Best Seller</span>
+                    <img src="./0000039.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Fashion</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Silver Bangles</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs: 400</div>
+                    <p class="text-blue-600">Code#000014</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div> -->
+
+            <!-- <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000040.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Eyewear</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Aviator Sunglasses</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">$75.00</div>
+                    <p class="text-blue-600">Code#000015</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div> -->
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000132.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Braclet</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden Braclet</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:350</div>
+                    <p class="text-blue-600">Code#0000132</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000133.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Braclet</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden Braclet</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:350</div>
+                    <p class="text-blue-600">Code#0000133</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000135.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden earings</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:750</div>
+                    <p class="text-blue-600">Code#0000135</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000137.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Silver earings</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:750</div>
+                    <p class="text-blue-600">Code#0000137</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000138.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Necklace</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Golden Necklace</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">RS:450</div>
+                    <p class="text-blue-600">Code#0000138</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000140.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Necklace</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">silver Necklace</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:450</div>
+                    <p class="text-blue-600">Code#0000140</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000141.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Zarqoon earings</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:1200</div>
+                    <p class="text-blue-600">Code#0000141</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000142.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Zarqoon earings</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:1200</div>
+                    <p class="text-blue-600">Code#0000142</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000143.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Red silver Diamond</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:1000</div>
+                    <p class="text-blue-600">Code#0000143</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000145.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">silver Diamond</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:1000</div>
+                    <p class="text-blue-600">Code#000015</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 overflow-hidden flex flex-col">
+                <div class="relative h-72 overflow-hidden bg-gray-100">
+                    <img src="./0000146.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-xs text-blue-600 font-bold uppercase mb-2">Earings</span>
+                    <h3 class="font-bold text-gray-800 text-lg mb-2">Blue Diamond</h3>
+                    <div class="flex items-center gap-3 mb-4 text-xl font-bold text-gray-900">Rs:1000</div>
+                    <p class="text-blue-600">Code#000015</p>
+                    <a href="contact.html"><button class="mt-auto w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition">Order Now</button></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-white border-y py-12">
+        <!-- <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="flex items-center gap-4 p-4 hover:bg-gray-50 rounded-xl transition">
+                <i class="fas fa-truck text-3xl text-blue-600"></i>
+                <div><h4 class="font-bold">Free Shipping</h4><p class="text-sm text-gray-500">On all orders over $50</p></div>
+            </div> -->
+            <!-- <div class="flex items-center gap-4 p-4 hover:bg-gray-50 rounded-xl transition">
+                <i class="fas fa-shield-halved text-3xl text-blue-600"></i>
+                <div><h4 class="font-bold">Secure Payment</h4><p class="text-sm text-gray-500">100% Secure</p></div>
+            </div> -->
+            <!-- <div class="flex items-center gap-4 p-4 hover:bg-gray-50 rounded-xl transition">
+                <i class="fas fa-rotate text-3xl text-blue-600"></i>
+                <div><h4 class="font-bold">Easy Returns</h4><p class="text-sm text-gray-500">30 Days Return</p></div>
+            </div> -->
+            <div class="flex items-center gap-4 p-4 hover:bg-gray-50 rounded-xl transition">
+                <i class="fas fa-headset text-3xl text-blue-600"></i>
+                <div><h4 class="font-bold">24/7 Support</h4><p class="text-sm text-gray-500">Contact us anytime</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-16 px-4 text-center">
+        <p>&copy; 2025 Shopiverse. Syed UNEEB</p>
+    </footer>
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
